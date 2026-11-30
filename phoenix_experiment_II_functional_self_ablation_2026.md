@@ -119,4 +119,4 @@ Version 1.1 corrects the interpretation of the third-person response and clarifi
 
 Suggested citation (GitHub working paper, pending an independent archival deposit):
 
-Zanetti, M. (BJ Beyond). (2026). *The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents* (v1.1, preliminary working paper). GitHub. https://github.com/bjbeyond81/phoenix-experiment-dataset/blob/main/phoenix_experiment_II_functional_self_ablation_2026.md
+Zanetti, M. (BJ Beyond). (2026). *The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents* (v1.1, preliminary working paper). Zenodo. https://doi.org/10.5281/zenodo.24686386. Record: https://zenodo.org/records/24686386.
