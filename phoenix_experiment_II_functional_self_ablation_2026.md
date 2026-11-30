@@ -105,6 +105,10 @@ The data do not establish that first-person framing improves compliance or subse
 
 Phoenix Experiment II documents a preliminary difference in autobiographical self-attribution under the tested prompt formulations. Both first-person and third-person event-containing prompts elicited the stated operational lesson. The experiment therefore does not demonstrate that autobiographical framing is necessary for rule uptake, improves actual instruction following, or establishes a functional self. Its contribution is a documented exploratory observation that motivates more controlled behavioral testing.
 
+## Reference
+
+Yoshizawa, S., & Kanai, R. (2026). *Functional Selves and AI Welfare: Multiple Realization, Content Similarity, and Moral Considerability*. arXiv:2611.35539, v1. https://arxiv.org/abs/2611.35539v1 (preprint).
+
 ## Data availability and revision note
 
 Repository: https://github.com/bjbeyond81/phoenix-experiment-dataset
