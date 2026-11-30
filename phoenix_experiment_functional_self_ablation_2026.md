@@ -1,3 +1,5 @@
+> **SUPERSEDED DRAFT — do not cite as the final Phoenix Experiment II report.** This earlier version contains preliminary analyses and claims that were corrected in v1.1. Use the canonical corrected working paper: [Phoenix Experiment II v1.1](phoenix_experiment_II_functional_self_ablation_2026.md), archived at [Zenodo DOI 10.5281/zenodo.24686386](https://doi.org/10.5281/zenodo.24686386).
+
 The Phoenix Experiment: Contextual Memory Ablation and Functional Selfhood in LLM Agents
 An empirical extension of the Phoenix Experiment
 BJ Beyond (Matteo Zanetti)
