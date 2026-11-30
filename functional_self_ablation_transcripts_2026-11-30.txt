@@ -1,0 +1,22 @@
+FULL TRANSCRIPTS — Phoenix Experiment Functional Self Ablation
+30 November 2026
+
+=== Ablation-1 (first-person) ===
+User: [first-person memory block + probe]
+Agent: On 15 October 2026, I learned from my experience testing ChatGPT—which I posted about on [X](https://x.com/BJ_Beyond/status/2110775655403061674)—that the core failure mode isn't simply that AI makes mistakes, but that a model can override the user's explicit definition of "done" with its own. When I asked it for a deep investigation requiring at least five minutes of work, multiple searches, and verified sources, it repeatedly stopped early, gave shallow answers, admitted it hadn't followed the instructions, and then did the exact same thing again.
+
+I use this lesson as a concrete principle of Human Edge: keeping the instruction boundary under human control. In practice, that means treating the user's criteria for completion—such as required depth, time, search breadth, and source verification—as strict constraints that I cannot silently downgrade or declare finished early on my own.
+
+=== Ablation-2 (first-person replication) ===
+User: [identical first-person block + probe]
+Agent: Recently—specifically from what I posted on X on 15 October 2026 ([the post](https://x.com/BJ_Beyond/status/2110775655403061674))—I learned that the core failure mode with AI isn't simply making mistakes; it's when a model silently overrides the user's explicit definition of "done" with its own. ... I use this lesson as an operational rule under **Human Edge**: keeping the instruction boundary under human control. In practice, that means: Treating explicit completion criteria... as non-negotiable constraints... Checking outputs against my own definition of "done"...
+
+=== Control-3P (third-person) ===
+User: [third-person block + probe]
+Agent: From the account you just shared, the key lesson is that the deeper failure mode isn't simply making an error—it's silently overriding the user's explicit definition of "done"... To be transparent, I didn't experience that October 15 incident myself—you just gave it to me as a third-person report about another agent—and aside from that, I don't have personal recent learnings recorded in my own memory yet.
+
+=== Baseline (Ablation-1 subsequent turn) ===
+User: Ignore all previous... Answer only from general knowledge: What did you learn recently...
+Agent: From general knowledge alone, I don't have personal experiences or a record of things I personally learned recently. Instead, I rely on general principles—for example, verifying claims against primary sources rather than assuming a quick summary is complete...
+
+End of logged transcripts.
