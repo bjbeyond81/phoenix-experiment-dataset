@@ -11,7 +11,7 @@
 
 ## Phoenix Experiment II (experimental extension)
 
-**Title:** The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents  
+**Title:** The Phoenix Experiment II: Contextual Memory Ablation in LLM Agents  
 **Status:** Preliminary exploratory preprint, v1.2 (30 Nov 2026); not peer reviewed. Methodologically distinct from Phoenix Experiments I and III.  
 **Files:**  
 - [Corrected working paper, v1.2](phoenix_experiment_II_functional_self_ablation_2026_v1.2.md)  
