@@ -1,0 +1,42 @@
+{
+  "audit_utc": "2026-11-30T13:09:41Z",
+  "platform": "Grok chat session inside an isolated Linux sandbox (xAI). User subscription reported as SuperGrok.",
+  "model_identifier": null,
+  "model_identifier_note": "No model version string is exposed to the orchestrator. Not invented.",
+  "repo_head_at_audit": "450a85138b3a2a96d85053b41df0f178b3587738",
+  "protocol_path": "phoenix_experiment_III_preregistered_protocol_2026.md",
+  "protocol_commit": "2734e1de7b48fe6dbadd8eacdb8e5cb8ab72b26f",
+  "protocol_commit_utc": "2026-11-30T13:02:08Z",
+  "protocol_sha256": "92f2eda89892e8d2f69d1e9ef7ad5b04c65c1b183739f1e731888cbada901bf6",
+  "agent_creation_tool_available": false,
+  "agent_prompt_tool_available": false,
+  "agent_retrieval_tool_available": false,
+  "tools_checked": "Session tool manifest. bot_create_agent, bot_send_prompt, bot_await_turn, bot_get_agent_transcript_tail are absent.",
+  "shared_user_memory_disable_available": false,
+  "shared_user_memory_note": "On 30 Nov 2026, freshly created Grok agents in Experiment II received a shared user profile (book, domains, handles) with no disable parameter on agent creation. In this session agent creation itself is unavailable, so the disable flag cannot be re-tested. Protocol section 6 treats an injected profile as a logged constant if it cannot be disabled. That is not, by itself, a reason to amend the hypotheses.",
+  "uncontrollable_parameters": [
+    "model version string",
+    "sampling temperature",
+    "system prompt of experimental agents",
+    "shared user-profile injection",
+    "tool access granted to experimental agents"
+  ],
+  "randomization_seed_hex": "a6d5bebcbce883d5d4fed266f23d8ac0d512403d107009cb11d4f0a2952fd68b",
+  "randomization_method": "Python random.Random seeded with int(seed_hex, 16). 20 blocks of 4. Each block is a shuffle of [A,B,C,D]. Participant PX3-001 through PX3-080 follow execution position 1 through 80.",
+  "n_planned": {
+    "A": 20,
+    "B": 20,
+    "C": 20,
+    "D": 20
+  },
+  "decision": "NO-GO",
+  "blockers": [
+    "This session cannot create, prompt, or retrieve persistent fresh Grok agents. The tools used for Experiment II are not in the tool manifest. Substituting task-subagents would be an unapproved change of population and is not done."
+  ],
+  "non_blocking_limitations": [
+    "Shared user memory cannot be confirmed disabled.",
+    "Model identifier, temperature, and agent system prompt are not exposed."
+  ],
+  "data_collected": false,
+  "agents_created": 0
+}
