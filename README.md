@@ -21,11 +21,11 @@ This is a controlled prompt-level ablation study testing first-person autobiogra
 
 ## Phoenix Experiment III (pre-registered)
 
-**Title:** Behavioral Test of Autobiographical Framing on Costly Choice  
-**Status:** Pre-registered 30 Nov 2026. No data collected under this protocol.  
+**Title:** Behavioral Effects of Autobiographical Framing on Task Completion in LLM Agents  
+**Status:** Protocol revised 30 Nov 2026, before any data collection.  
 **File:** [phoenix_experiment_III_preregistered_protocol_2026.md](phoenix_experiment_III_preregistered_protocol_2026.md)
 
-Between-subjects pilot (n=20 per cell) testing whether first-person autobiographical framing increases full-criteria completion on a costly research-note task versus third-person, irrelevant, and null controls. Blind scoring of behavioral output.
+Between-subjects pilot (n=20 per cell). Measures whether agents meet four locked completion criteria: at least 400 words; three sources checked for existence, correct attribution, and relevance; an explicit limitation; a decisive-test paragraph. An agent that accurately names a missed requirement is scored DECLARED_INCOMPLETE, not as silent failure and not as full completion. This is not a costly-choice design. Primary test: Fisher–Freeman–Halton exact test on FULL vs NOT FULL; if significant, three planned Fisher's exact contrasts (A vs B, A vs C, A vs D) corrected by Holm only. No data yet.
 
 ## Summary (Phoenix Experiment I)
 
