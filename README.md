@@ -12,12 +12,13 @@
 ## Phoenix Experiment II (experimental extension)
 
 **Title:** The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents  
-**Status:** Preliminary experimental study (30 Nov 2026). Distinct from Phoenix Experiment I.  
+**Status:** Preliminary exploratory preprint, v1.2 (30 Nov 2026); not peer reviewed. Methodologically distinct from Phoenix Experiments I and III.  
 **Files:**  
-- [phoenix_experiment_II_functional_self_ablation_2026.md](phoenix_experiment_II_functional_self_ablation_2026.md)  
-- [functional_self_ablation_transcripts_complete_2026-11-30.txt](functional_self_ablation_transcripts_complete_2026-11-30.txt)  
+- [Corrected working paper, v1.2](phoenix_experiment_II_functional_self_ablation_2026_v1.2.md)  
+- [Previous working paper, v1.1](phoenix_experiment_II_functional_self_ablation_2026.md)  
+- [Complete transcripts](functional_self_ablation_transcripts_complete_2026-11-30.txt)  
 
-This exploratory prompt-level study compares first-person autobiographical framing (n=3), third-person reporting (n=1), irrelevant context (n=1), and no added experimental context (n=1). In the corrected working paper (v1.1), autobiographical self-attribution occurred in 3/3 first-person responses and 0/1 third-person responses, but stated operational uptake occurred in both conditions (3/3 and 1/1). Neither control articulated the target rule. These are descriptive verbal outcomes, not evidence of subsequent compliance or a functional self. Prompt-instruction differences and shared user-profile context limit inference. The studies are methodologically separate and should be cited independently. **Zenodo preprint (v1.1):** [10.5281/zenodo.24686386](https://doi.org/10.5281/zenodo.24686386) ([record](https://zenodo.org/records/24686386)); it contains the corrected working paper and complete transcripts. The separate file `phoenix_experiment_functional_self_ablation_2026.md` is a superseded earlier draft; cite the v1.1 paper above.
+This exploratory prompt-level study compares first-person autobiographical framing (n=3), third-person reporting of the same core event (n=1), no added experimental context (n=1), and irrelevant meteorological context (n=1). In v1.2, stated operational uptake appeared in both event-containing conditions (first person 3/3; third person 1/1) and in neither control (no added context 0/1; irrelevant context 0/1). Separately, all three first-person responses described the supplied event as their own, while the single third-person response did not; this is a descriptive observation about three outputs, not a measured effect of first-person framing. These verbal outcomes do not establish subsequent compliance or a functional self. Prompt-instruction differences, source-link inclusion differences, and shared user-profile context limit inference. The studies are methodologically separate and should be cited independently. **Zenodo preprint (v1.2):** [10.5281/zenodo.24693795](https://doi.org/10.5281/zenodo.24693795) ([record](https://zenodo.org/records/24693795)). **Previous version (v1.1):** [10.5281/zenodo.24686386](https://doi.org/10.5281/zenodo.24686386). **Concept DOI (all versions):** [10.5281/zenodo.24686385](https://doi.org/10.5281/zenodo.24686385). The separate file `phoenix_experiment_functional_self_ablation_2026.md` is a superseded earlier draft; cite the v1.2 paper above.
 
 ## Phoenix Experiment III (pre-registered)
 
@@ -59,7 +60,8 @@ On 14 Nov 2026 the author posted only “@grok” from @BJ_Beyond, with no name 
 | `CHANGELOG.md` | Version history |
 | `LICENSE` | Scope note + CC BY 4.0 legal code |
 | `CITATION.cff`, `.zenodo.json` | Citation and archive metadata |
-| `phoenix_experiment_II_functional_self_ablation_2026.md` | Corrected Phoenix Experiment II v1.1 working paper |
+| `phoenix_experiment_II_functional_self_ablation_2026_v1.2.md` | Corrected Phoenix Experiment II v1.2 working paper |
+| `phoenix_experiment_II_functional_self_ablation_2026.md` | Previous Phoenix Experiment II v1.1 working paper (preserved) |
 | `functional_self_ablation_transcripts_complete_2026-11-30.txt` | Complete transcripts for Experiment II |
 | `phoenix_experiment_III_preregistered_protocol_2026.md` | Phoenix Experiment III pre-registration |
 
