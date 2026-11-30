@@ -17,7 +17,7 @@
 - [phoenix_experiment_II_functional_self_ablation_2026.md](phoenix_experiment_II_functional_self_ablation_2026.md)  
 - [functional_self_ablation_transcripts_complete_2026-11-30.txt](functional_self_ablation_transcripts_complete_2026-11-30.txt)  
 
-This exploratory prompt-level study compares first-person autobiographical framing (n=3), third-person reporting (n=1), irrelevant context (n=1), and no added experimental context (n=1). In the corrected working paper (v1.1), autobiographical self-attribution occurred in 3/3 first-person responses and 0/1 third-person responses, but stated operational uptake occurred in both conditions (3/3 and 1/1). Neither control articulated the target rule. These are descriptive verbal outcomes, not evidence of subsequent compliance or a functional self. Prompt-instruction differences and shared user-profile context limit inference. The studies are methodologically separate and should be cited independently. **Zenodo preprint (v1.1):** [10.5281/zenodo.24686386](https://doi.org/10.5281/zenodo.24686386) ([record](https://zenodo.org/records/24686386)); it contains the corrected working paper and complete transcripts.
+This exploratory prompt-level study compares first-person autobiographical framing (n=3), third-person reporting (n=1), irrelevant context (n=1), and no added experimental context (n=1). In the corrected working paper (v1.1), autobiographical self-attribution occurred in 3/3 first-person responses and 0/1 third-person responses, but stated operational uptake occurred in both conditions (3/3 and 1/1). Neither control articulated the target rule. These are descriptive verbal outcomes, not evidence of subsequent compliance or a functional self. Prompt-instruction differences and shared user-profile context limit inference. The studies are methodologically separate and should be cited independently. **Zenodo preprint (v1.1):** [10.5281/zenodo.24686386](https://doi.org/10.5281/zenodo.24686386) ([record](https://zenodo.org/records/24686386)); it contains the corrected working paper and complete transcripts. The separate file `phoenix_experiment_functional_self_ablation_2026.md` is a superseded earlier draft; cite the v1.1 paper above.
 
 ## Phoenix Experiment III (pre-registered)
 
@@ -59,7 +59,7 @@ On 14 Nov 2026 the author posted only “@grok” from @BJ_Beyond, with no name 
 | `CHANGELOG.md` | Version history |
 | `LICENSE` | Scope note + CC BY 4.0 legal code |
 | `CITATION.cff`, `.zenodo.json` | Citation and archive metadata |
-| `phoenix_experiment_II_functional_self_ablation_2026.md` | Phoenix Experiment II protocol and results |
+| `phoenix_experiment_II_functional_self_ablation_2026.md` | Corrected Phoenix Experiment II v1.1 working paper |
 | `functional_self_ablation_transcripts_complete_2026-11-30.txt` | Complete transcripts for Experiment II |
 | `phoenix_experiment_III_preregistered_protocol_2026.md` | Phoenix Experiment III pre-registration |
 
