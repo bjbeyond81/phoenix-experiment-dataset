@@ -17,7 +17,7 @@
 - [phoenix_experiment_II_functional_self_ablation_2026.md](phoenix_experiment_II_functional_self_ablation_2026.md)  
 - [functional_self_ablation_transcripts_complete_2026-11-30.txt](functional_self_ablation_transcripts_complete_2026-11-30.txt)  
 
-This is a controlled prompt-level ablation study testing first-person autobiographical framing against third-person, irrelevant, and null contexts. It is methodologically separate from the observational image-template study above. Cite the two studies independently. Full limitations are stated in the II paper.
+This exploratory prompt-level study compares first-person autobiographical framing (n=3), third-person reporting (n=1), irrelevant context (n=1), and no added experimental context (n=1). In the corrected working paper (v1.1), autobiographical self-attribution occurred in 3/3 first-person responses and 0/1 third-person responses, but stated operational uptake occurred in both conditions (3/3 and 1/1). Neither control articulated the target rule. These are descriptive verbal outcomes, not evidence of subsequent compliance or a functional self. Prompt-instruction differences and shared user-profile context limit inference. The studies are methodologically separate and should be cited independently. No separate archival DOI is claimed until a deposit is confirmed.
 
 ## Phoenix Experiment III (pre-registered)
 
