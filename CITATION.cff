@@ -1,12 +1,16 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite the working paper (see README) and the dataset as below."
 type: dataset
-title: "Phoenix Experiment — Grok image interactions dataset (v1.1)"
+title: "Phoenix Experiment — Grok image interactions dataset"
 authors:
   - name: BJ Beyond
-version: "1.1"
-doi: 10.5281/zenodo.24209866
-date-released: "2026-11-14"
+version: "v1.1.2"
+doi: 10.5281/zenodo.24497343
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24209866
+    description: Concept DOI for all dataset versions.
+date-released: "2026-11-24"
 license: CC-BY-4.0
 repository-code: "https://github.com/bjbeyond81/phoenix-experiment-dataset"
 url: "https://bjbeyond81.github.io/phoenix-experiment-dataset/"
@@ -36,8 +40,9 @@ preferred-citation:
     - name: BJ Beyond
   year: 2026
   month: 11
-  date-released: "2026-11-14"
-  doi: 10.5281/zenodo.24221577
-  url: "https://doi.org/10.5281/zenodo.24221577"
+  date-released: "2026-11-24"
+  version: "1.1.2"
+  doi: 10.5281/zenodo.24497399
+  url: "https://doi.org/10.5281/zenodo.24497399"
   notes: "Working paper. Also available as paper/phoenix-experiment-paper.pdf in this repository."
   institution: BJ Beyond
