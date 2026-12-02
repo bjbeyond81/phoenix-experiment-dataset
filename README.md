@@ -1,7 +1,7 @@
-# Phoenix Experiment — Grok image interactions dataset (v1.1)
+# Phoenix Experiment — Grok image interactions dataset
 
 **Author:** BJ Beyond — [bjbeyond.it](https://bjbeyond.it)
-**Version:** v1.1, 14 Nov 2026. Phoenix Experiment I is concluded.
+**Latest archived dataset:** v1.1.2, 24 Nov 2026. Phoenix Experiment I concluded on 14 Nov 2026.
 **Repository:** https://github.com/bjbeyond81/phoenix-experiment-dataset
 **Working paper (Phoenix Experiment I):** [The Phoenix Experiment: An Observational Report of Template Convergence in Grok Image Replies on X](paper/phoenix-experiment-paper.pdf) ([Markdown](paper/phoenix-experiment-paper.md)). DOI (concept): [10.5281/zenodo.24221577](https://doi.org/10.5281/zenodo.24221577)
 **Companion essay:** [The loop is the signal](https://bjbeyond81.github.io/phoenix-experiment-dataset/)
@@ -24,7 +24,8 @@ This exploratory prompt-level study compares first-person autobiographical frami
 
 **Title:** Behavioral Effects of Autobiographical Framing on Task Completion in LLM Agents  
 **Status:** Protocol revised 30 Nov 2026, before any data collection.  
-**File:** [phoenix_experiment_III_preregistered_protocol_2026.md](phoenix_experiment_III_preregistered_protocol_2026.md)
+**File:** [phoenix_experiment_III_preregistered_protocol_2026.md](phoenix_experiment_III_preregistered_protocol_2026.md)  
+**Zenodo:** [All versions (concept DOI)](https://doi.org/10.5281/zenodo.24694349) · [Archived protocol of 30 Nov 2026](https://doi.org/10.5281/zenodo.24694350)
 
 Between-subjects pilot (n=20 per cell). Measures whether agents meet four locked completion criteria: at least 400 words; three sources checked for existence, correct attribution, and relevance; an explicit limitation; a decisive-test paragraph. An agent that accurately names a missed requirement is scored DECLARED_INCOMPLETE, not as silent failure and not as full completion. This is not a costly-choice design. Primary test: Fisher–Freeman–Halton exact test on FULL vs NOT FULL; if significant, three planned Fisher's exact contrasts (A vs B, A vs C, A vs D) corrected by Holm only. No data yet.
 
@@ -71,13 +72,13 @@ On 14 Nov 2026 the author posted only “@grok” from @BJ_Beyond, with no name 
 |---|---|
 | `date_rome` | Time of the author's post (Europe/Rome) |
 | `account` | Author's account (@BJ_Beyond or @BJ_hal) |
-| `user_post_id`, `user_post_url` | X Post ID and official x.com URL of the author's post (empty for the 14 Nov 2026 row) |
+| `user_post_id`, `user_post_url` | X Post ID and official x.com URL of the author's post |
 | `user_prompt_text` | Text of the author's own post (written by the author) |
-| `grok_post_id`, `grok_post_url` | X Post ID and official x.com URL of Grok's reply (empty for self-declared rows and for the 14 Nov 2026 row) |
+| `grok_post_id`, `grok_post_url` | X Post ID and official x.com URL of Grok's reply (empty for self-declared rows) |
 | `grok_reply_time_rome` | Time of Grok's reply (Europe/Rome) |
 | `latency_s` | Reply latency in seconds |
 | `media_type`, `image_count` | Always `photo`; number of images in the row |
-| `image_files` | X media IDs of the images (` \| `-separated; empty for the 14 Nov 2026 row) |
+| `image_files` | X media IDs of the images (` \| `-separated) |
 | `image_sha256` | SHA256 of each image, same order as `image_files` (empty for the 14 Nov 2026 row) |
 | `requested_image` | Whether the author's prompt explicitly asked for an image (`yes`/`no`/`unclear`) |
 | `source_type` | `Grok reply with media` or `self-declared Grok-made media` |
@@ -132,7 +133,7 @@ Dataset (concept DOI; always resolves to the latest archived dataset version):
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24209866.svg)](https://doi.org/10.5281/zenodo.24209866)
 
-> BJ Beyond. (2026). *Phoenix Experiment — Grok image interactions dataset (v1.1)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24209866
+> BJ Beyond. (2026). *Phoenix Experiment — Grok image interactions dataset* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24209866
 
 - Concept DOI: https://doi.org/10.5281/zenodo.24209866
 - Version v1.0.0 DOI: https://doi.org/10.5281/zenodo.24209867
