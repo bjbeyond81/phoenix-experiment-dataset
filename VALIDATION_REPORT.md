@@ -159,3 +159,15 @@ The validator's passing checks include:
 **Important limits:** the 58 media files named in the root checksum manifest are absent from the checkout, so their bytes could not be verified. One additional CSV image filename has no hash, as already documented. The Experiment III manifest still omits the authoritative protocol file. The successful run validates repository arithmetic/structure and the frozen allocation only; it does not validate scientific claims, prompt construct validity, source relevance, coder agreement, or an Experiment III outcome.
 
 Earlier failed CI runs remain visible in Actions history. They exposed and led to correction of the test import path and the dataset's descriptive pre-window label. The corrected run above is the first passing end-to-end CI result.
+
+
+## 11. Final branch-head verification
+
+After all proposal artifacts and the updated plan/report were committed, GitHub Actions run [#10](https://github.com/bjbeyond81/phoenix-experiment-dataset/actions/runs/47562465252) validated commit `192547cfc5cc05b0719e6eca1488f168af4fc35f`.
+
+**Result: SUCCESS.** Both CI steps completed successfully:
+- unit tests: success;
+- repository validator: success;
+- validator summary: 15 passed, 0 failed, exit code 0.
+
+This is the final full CI run for the completed proposal package. Subsequent changes, if any, must trigger a new run.
