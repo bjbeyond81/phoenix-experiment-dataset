@@ -60,7 +60,7 @@ def check_dataset(root: Path, report: dict) -> None:
         f"expected {EXPECTED_ROWS}; observed {len(rows)}")
 
     in_window = [r for r in rows if r.get("in_window", "").strip().lower() == "yes"]
-    pre_window = [r for r in rows if r.get("in_window", "").strip().lower() == "no"]
+    pre_window = [r for r in rows if r.get("in_window", "").strip().lower().startswith("no")]
     grok = [r for r in in_window if r.get("source_type", "").strip() == "Grok reply with media"]
     self_declared = [r for r in in_window if r.get("source_type", "").strip() == "self-declared Grok-made media"]
     add("in_window_count", len(in_window) == EXPECTED_IN_WINDOW,
