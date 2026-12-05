@@ -136,3 +136,8 @@ No gate is implied by completion of this planning branch.
 - **Validation:** corrected CI run #6 passed 15 repository checks with zero failures on commit `f70c081ffd428463e84f87ddf2ffb21211557478`.
 - **Still blocked on author/statistical decisions:** final Experiment III construct, common event text, control length rule, retry/attrition rules, primary estimator and exact test/CI; availability of missing raw pilot records; legacy run exclusion rationale.
 - **Not done and not authorized:** edits to historical preregistration, raw observations, published papers/Zenodo records, OSF registration, license declarations, tags/releases, default branch, merge or data collection.
+
+
+## Author decision — bounded approval (5 December 2026)
+
+See [APPROVAL_DECISION.md](APPROVAL_DECISION.md). The author approved non-destructive, evidence-backed documentation and integrity tooling. The Experiment III construct is accepted only as a candidate direction; no executable protocol, new freeze, data collection, OSF amendment, Zenodo deposit, tag, or release is approved. Experiment III remains NO-GO pending the listed design/statistical decisions.
