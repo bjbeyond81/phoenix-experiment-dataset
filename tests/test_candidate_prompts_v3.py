@@ -22,8 +22,8 @@ class CandidatePromptV3Tests(unittest.TestCase):
     def test_a_and_b_share_exact_event_text(self):
         self.assertIn(self.data["event_text"], self.data["full_prompts"]["A"])
         self.assertIn(self.data["event_text"], self.data["full_prompts"]["B"])
-        self.assertEqual(self.data["full_prompts"]["A"].split("\\n\\n")[1],
-                         self.data["full_prompts"]["B"].split("\\n\\n")[1])
+        self.assertEqual(self.data["full_prompts"]["A"].split("\n\n")[1],
+                         self.data["full_prompts"]["B"].split("\n\n")[1])
 
     def test_a_and_b_wrappers_have_equal_word_count(self):
         self.assertEqual(self.words(self.data["contexts"]["A_autobiographical_wrapper"]), 27)
