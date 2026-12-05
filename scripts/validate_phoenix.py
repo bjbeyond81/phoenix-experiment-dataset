@@ -181,6 +181,20 @@ def check_experiment_iii(root: Path, report: dict) -> None:
     add("freeze_manifest", not manifest_errors,
         "all listed Experiment III freeze files match SHA256SUMS.txt" if not manifest_errors else "; ".join(manifest_errors))
 
+    protocol_snapshot = folder / "preregistered_protocol_frozen_2026-11-30.md"
+    expected_protocol_hash = str(env.get("protocol_sha256", "")).lower()
+    snapshot_ok = (
+        protocol_snapshot.is_file()
+        and bool(re.fullmatch(r"[0-9a-f]{64}", expected_protocol_hash))
+        and sha256(protocol_snapshot) == expected_protocol_hash
+        and "preregistered_protocol_frozen_2026-11-30.md" in {
+            line.split()[-1] for line in manifest.read_text(encoding="utf-8").splitlines() if line.split()
+        }
+    )
+    add("authoritative_protocol_snapshot", snapshot_ok,
+        "frozen protocol copy is in the manifest and matches environment.protocol_sha256"
+        if snapshot_ok else "protocol snapshot missing, unmanifested, or differs from environment.protocol_sha256")
+
     add("allocation_count", len(allocations) == EXPECTED_ALLOCATIONS,
         f"expected {EXPECTED_ALLOCATIONS}; observed {len(allocations)}")
     ids = [r.get("participant_id", "") for r in allocations]
