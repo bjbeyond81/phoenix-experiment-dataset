@@ -267,3 +267,33 @@ GitHub Actions run #6 passed the implemented read-only checks: 15 passed, 0 fail
 - **Validation:** CI reports the protocol snapshot check PASS.
 
 **Boundary:** These are corrected working artifacts and archive checks. They do not amend the historical preregistration or authorize Experiment III execution.
+
+
+## Superseding correction — Phoenix III candidate v3
+
+### PC-P1-01 — A/B actor and framing confound
+
+- **Original:** historical `experiment_III/prompts.json` describes A as “I posted” and B as “an agent posted”. Actor identity and grammatical perspective therefore change together.
+- **Proposed:** candidate v3 uses the same event string in A and B, naming BJ Beyond as the actor in both. The event date, source URL, factual assertions, order, and probe are byte-identical. Only the instruction wrapper differs: autobiographical context about BJ Beyond versus third-person information about BJ Beyond.
+- **Justification:** isolates the intended contextual-framing contrast without implying the agent personally experienced the event.
+- **Evidence:** immutable historical `experiment_III/prompts.json`; candidate `proposals/phoenix_III_candidate_prompts_v3.json`; regression tests in `tests/test_candidate_prompts_v3.py`.
+- **Limitation:** event text is normalized from the historical prompt, not verified against the original X post body. Author source-check is a freeze gate.
+
+### PC-P1-02 — Preserve true null D; correct the length claim
+
+- **Original:** D is the probe alone (94 whitespace-delimited words); A/B/C have added context. The old wording implied all four prompts were equivalent in length.
+- **Proposed:** retain D as the true no-added-context condition. Match A/B/C context blocks at 120 whitespace-delimited words and retain the identical 94-word probe. Full prompt totals are A=214, B=214, C=214, D=94. Revise the research question and interpretation: A/B is the primary framing contrast; A/C is a matched-length contextual-content contrast; D comparisons are exploratory because they conflate context presence, content and length.
+- **Justification:** padding D would destroy its meaning as a null/no-context condition. The scientifically honest correction is to preserve D and narrow the claims.
+- **Evidence:** exact strings and computed counts in candidate v3; eight regression tests.
+- **Limitation:** whitespace counts are not model-token counts. Tokenizer counts must be recorded if available; otherwise disclose the limitation.
+
+### PC-P2-07 — Historical protocol in the freeze manifest
+
+- **Original:** authoritative 30 November protocol was absent from the Experiment III freeze manifest.
+- **Correction:** an exact snapshot is present at `experiment_III/preregistered_protocol_frozen_2026-11-30.md`, listed in `experiment_III/SHA256SUMS.txt`, and checked against `environment.json` by the validator.
+- **Preservation:** root-level historical protocol, historical prompt JSON, seed, allocation and published records remain unchanged.
+
+### Version disposition
+
+- Candidate v2 is marked `SUPERSEDED_DO_NOT_USE` because it replaced the true null D with a library-context condition.
+- Candidate v3 is the only current prompt-design candidate. It remains a draft, not frozen and not authorized for execution.
