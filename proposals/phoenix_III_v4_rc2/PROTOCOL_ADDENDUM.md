@@ -1,0 +1,5 @@
+# Phoenix III v4.0-rc2 — source-corrected review candidate
+
+This prospective candidate supersedes **rc1 only for source provenance and stimulus text**. Read the rc1 PROTOCOL.md, CODING_MANUAL.md, methods.py, execution and coding templates, and activation checklist together with this addendum. For exact stimuli use rc2/prompts.json, not rc1/prompts.json. All other design and analysis provisions remain unchanged. The source requirement is now framed as acceptance of a screenshot-grounded attributed vignette, not a claim of independent verification of the full post.
+
+A/B/C: 115 context whitespace words, 209 total; D: 0 context, 94 total. The author-supplied screenshot supports the visible account. The post ID is not visible and the final sentence is partially obscured; neither is represented as independently authenticated. No new model runs, no modifications to the historical materials or the December 10–15 phase. NO-GO until the other activation gates are met. A new complete registration manifest must identify the rc1 dependencies and rc2 overrides, or assemble them into a single prospective release before execution.
