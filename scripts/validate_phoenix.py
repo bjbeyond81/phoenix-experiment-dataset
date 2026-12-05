@@ -230,7 +230,7 @@ def check_experiment_iii(root: Path, report: dict) -> None:
 
     report["experiment_III"] = {
         "checks": checks,
-        "manifest_note": "The current freeze manifest does not include the authoritative protocol file; this is a documented coverage gap, not silently repaired by this validator."
+        "manifest_note": "The manifest includes an exact protocol snapshot; authoritative hash equality is checked separately against environment.json."
     }
 
 
