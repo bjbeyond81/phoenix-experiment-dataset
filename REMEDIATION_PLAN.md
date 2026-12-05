@@ -150,3 +150,14 @@ See [APPROVAL_DECISION.md](APPROVAL_DECISION.md). The author approved non-destru
 - **P2.07 freeze manifest:** repaired. The historical protocol now has an exact in-folder snapshot, manifest entry and automated hash check against `environment.json`.
 - **Automated validation:** 10 Python unit tests and 16 repository integrity checks passed on main at commit `6b7f5fa046bb861a96cd5fb0a6dcbe83035540ef`.
 - **Still NO-GO:** no new protocol freeze, statistical analysis plan, source-text confirmation, agent creation or data collection is approved by these structural fixes.
+
+
+## Phoenix III candidate v3 — current disposition
+
+- Candidate v2 is retired and marked `SUPERSEDED_DO_NOT_USE`; its D condition incorrectly added a library passage.
+- Candidate v3 restores D as the probe alone. A/B/C context blocks are 120 whitespace-delimited words; full prompts are A=214, B=214, C=214, D=94.
+- A and B use identical event text naming BJ Beyond as actor; only the contextual-framing wrapper differs.
+- The primary estimand is narrowed to A versus B. A/C is secondary. Comparisons involving D are exploratory because D intentionally has no added context and is shorter.
+- Historical 30 November protocol remains immutable; candidate v3 is a new prospective draft.
+- Remaining freeze gates: author verification of event paraphrase against original X post; independent statistician approval of blocked randomization test/interval/multiplicity details; tokenizer/control review; executable agent creation and retrieval capability.
+- Until those gates are met, Experiment III remains NO-GO. No prompts may be submitted and no data collected.
