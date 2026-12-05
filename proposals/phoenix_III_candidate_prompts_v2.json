@@ -91,7 +91,7 @@
     "limitation": "Equal whitespace word count does not guarantee equal model-token count or semantic neutrality. Validate with the selected model tokenizer where available and conduct independent content review before a new preregistration."
   },
   "unresolved": {
-    "event_text_source_check": "The normalized event statement is not verified as a verbatim transcript of the 15 October X post; source URL was not accessible to the web reader. Author must confirm every factual clause against the original post before freezing.",
+    "event_text_source_check": "The post ID encodes 2026-10-15 16:51:47.220 UTC (Snowflake timestamp decoded from the ID), which supports the date. The post body itself was not independently retrieved in this pass; author must compare every factual clause in the normalized paraphrase with the original post before freezing.",
     "statistical_plan": "The confirmatory contrasts, exact test, block-aware estimator, confidence interval, multiplicity, zero-cell and attrition rules remain to be finalized.",
     "execution": "NO-GO. Do not create agents, submit prompts, collect data, or analyze outcomes using this draft."
   }
