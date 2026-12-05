@@ -18,7 +18,7 @@ The only intended A/B difference is the framing instruction:
 
 This is **contextual framing**, not a pure grammatical-person manipulation. It does not show that the agent personally experienced the event or possesses autobiographical memory.
 
-The normalized event statement is still a proposed paraphrase, not a verbatim transcript. The source URL could not be retrieved by the web reader during this correction. The author must compare the wording with the original post and confirm it before any new protocol is frozen.
+The post ID independently decodes to 15 October 2026, 16:51:47.220 UTC. The post body itself was not independently retrieved in this pass, so the normalized event statement remains a proposed paraphrase, not a verified transcript. The author must compare every factual clause with the original post and confirm it before any new protocol is frozen.
 
 ### 1.2 D is no longer an unmatched empty prompt
 
