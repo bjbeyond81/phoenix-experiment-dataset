@@ -103,3 +103,28 @@ Synthetic data must be clearly labeled and must never be mixed with experimental
 **Repository remediation status: proposal only.**  
 **Published materials: unchanged by this branch.**  
 **Next gate:** author approval of the Experiment III construct and analysis plan, followed by implementation of synthetic validation tooling.
+
+## 8. CI implementation update
+
+A dependency-free validator and unit-test harness were added on the remediation branch:
+- `scripts/validate_phoenix.py`
+- `tests/test_validate_phoenix.py`
+- `.github/workflows/phoenix-remediation-validation.yml`
+
+The first CI attempts exposed two implementation defects in the new harness, not in the published data:
+1. The test module initially looked for the validator inside `tests/`; corrected to load it from `scripts/`.
+2. The dataset's pre-window flag is stored as descriptive text (`no (pre-August)`), not the literal `no`; corrected to recognize values beginning with `no`.
+
+The failed initial run is retained in the Actions history and must not be represented as a passing validation. A new run on the corrected commit is required to establish the final result.
+
+The validator also checks the Experiment III freeze manifest, 80-row allocation, unique participant IDs, one occurrence of A/B/C/D per block, exact seed reproduction, and the recorded NO-GO/no-observation fields. It reports absent Experiment I media files as unavailable for byte-level checking rather than checksum failures.
+
+## 9. Scope of the implemented validator
+
+The validator checks repository integrity and reproducibility of selected derived structure only. It does not:
+- establish that a model has a memory, self, identity or welfare status;
+- establish a causal effect of contextual framing;
+- validate citation relevance by itself;
+- replace human blinded coding;
+- establish that no Experiment III execution occurred outside this repository;
+- repair any original experimental file or published archive.
