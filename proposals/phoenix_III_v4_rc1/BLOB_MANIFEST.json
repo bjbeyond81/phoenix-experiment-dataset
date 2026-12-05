@@ -1,0 +1,17 @@
+{
+  "algorithm": "Git blob SHA-1 (content-addressed Git objects; not SHA-256)",
+  "git_blob_sha1": {
+    "PROTOCOL.md": "eeab2d06dd801af38cf8c46f5a0affcb38a1d6d7",
+    "prompts.json": "1c47062baf6e05681c019dfffbc336bd6ea67219",
+    "CODING_MANUAL.md": "bc0fb541ee7033d705777ca266d2cb3edb7f7217",
+    "methods.py": "4777883a3a2bd9481adf868bc62203015853753b",
+    "ACTIVATION_CHECKLIST.md": "33cb988eebbd32e9164478d8955f80eb4c5f94f8",
+    "CHANGELOG.md": "1bfe69c16bb7303a3223730af16dd948f71f5fde",
+    "attempts.csv": "4da3827fa0e918626dad301683fffcd33d64cfb4",
+    "coding.csv": "a94ccaf59b17e023871c618df0b25c301062b10a",
+    "citations.csv": "74bc6778846cda89cdf9d91dfd862f7692dedfc7",
+    "terminal.csv": "8bf958489049965f3c05da0408d54341449e14c4",
+    "environment.json": "4e19ab8b22f83e3973c2808831d4ed43d462dfc9"
+  },
+  "note": "Candidate package only; SHA-256 release manifest required before registration."
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.12",
+  "dependencies": [],
+  "runtime_model": null,
+  "tokenizer": null,
+  "status": "NOT_MEASURED_PRE_EXECUTION",
+  "required_fields": [
+    "platform",
+    "model_identifier",
+    "sampling_parameters",
+    "system_profile",
+    "tools",
+    "session_isolation",
+    "tokenizer_version",
+    "token_counts"
+  ],
+  "synthetic_only": true
+}
