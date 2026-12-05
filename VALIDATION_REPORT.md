@@ -220,7 +220,7 @@ An intermediate run failed because the freeze README had been edited without upd
 
 ### Remaining scientific limitations
 
-- The normalized event text in the candidate prompt is a paraphrase and has **not** been verified against the original X post; the URL was not accessible to the web reader during this pass. Author confirmation is required.
+- The post ID independently decodes to 15 October 2026, 16:51:47.220 UTC. The post body was not independently retrieved, so the normalized event text remains an unverified paraphrase; author confirmation against the original post is required.
 - Whitespace word-count equality does not establish model-token equality or semantic equivalence of controls.
 - The confirmatory estimand/contrasts, block-aware analysis, confidence interval, multiplicity, zero-cell, retry/attrition, exclusion/replacement, and coder/blinding rules are not all finalized in a new protocol.
 - The candidate prompts are not frozen and have not been submitted to agents.
