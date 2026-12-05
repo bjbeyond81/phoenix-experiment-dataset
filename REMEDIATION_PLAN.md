@@ -141,3 +141,12 @@ No gate is implied by completion of this planning branch.
 ## Author decision — bounded approval (5 December 2026)
 
 See [APPROVAL_DECISION.md](APPROVAL_DECISION.md). The author approved non-destructive, evidence-backed documentation and integrity tooling. The Experiment III construct is accepted only as a candidate direction; no executable protocol, new freeze, data collection, OSF amendment, Zenodo deposit, tag, or release is approved. Experiment III remains NO-GO pending the listed design/statistical decisions.
+
+
+## Structural correction update — 5 December 2026
+
+- **P1.1 A/B manipulation:** candidate v2 now holds the event actor, source, date and event text constant; only contextual framing changes. Construct validity and source-text confirmation remain open.
+- **P1.1 / D control:** candidate v2 replaces the empty D arm with a neutral, length-matched context. Whitespace counts are equal; model-token and semantic equivalence are not yet established.
+- **P2.07 freeze manifest:** repaired. The historical protocol now has an exact in-folder snapshot, manifest entry and automated hash check against `environment.json`.
+- **Automated validation:** 10 Python unit tests and 16 repository integrity checks passed on main at commit `6b7f5fa046bb861a96cd5fb0a6dcbe83035540ef`.
+- **Still NO-GO:** no new protocol freeze, statistical analysis plan, source-text confirmation, agent creation or data collection is approved by these structural fixes.
