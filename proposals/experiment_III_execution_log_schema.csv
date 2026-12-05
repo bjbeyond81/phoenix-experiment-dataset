@@ -1,0 +1,1 @@
+participant_id,assigned_condition,block,execution_position,attempt_id,retry_index,started_at_utc,completed_at_utc,attempt_status,failure_code,output_sha256,exclusion_reason,replacement_for_participant_id,analysis_included,operator_notes
