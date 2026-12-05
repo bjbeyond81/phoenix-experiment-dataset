@@ -128,3 +128,11 @@ Actions:
 - **Gate D:** separately approve any merge, publication, Zenodo deposit or OSF amendment.
 
 No gate is implied by completion of this planning branch.
+
+
+## Current execution status (updated after CI)
+
+- **Completed on this branch:** three core deliverables; P1 protocol revision proposal; functional-self evidence notice proposal; seven-run inventory; proposed coding and execution-log schemas; read-only validator; unit tests; GitHub Actions workflow.
+- **Validation:** corrected CI run #6 passed 15 repository checks with zero failures on commit `f70c081ffd428463e84f87ddf2ffb21211557478`.
+- **Still blocked on author/statistical decisions:** final Experiment III construct, common event text, control length rule, retry/attrition rules, primary estimator and exact test/CI; availability of missing raw pilot records; legacy run exclusion rationale.
+- **Not done and not authorized:** edits to historical preregistration, raw observations, published papers/Zenodo records, OSF registration, license declarations, tags/releases, default branch, merge or data collection.
