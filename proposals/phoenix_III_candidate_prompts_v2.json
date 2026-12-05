@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0-draft",
-  "status": "DRAFT_NOT_FROZEN_NOT_AUTHORIZED_FOR_EXECUTION",
+  "status": "SUPERSEDED_DO_NOT_USE",
   "purpose": "Candidate prompt set correcting actor-reference confounding and the unmatched null-condition length",
   "historical_protocol_commit": "2734e1de7b48fe6dbadd8eacdb8e5cb8ab72b26f",
   "historical_protocol_sha256": "92f2eda89892e8d2f69d1e9ef7ad5b04c65c1b183739f1e731888cbada901bf6",
@@ -94,5 +94,7 @@
     "event_text_source_check": "The post ID encodes 2026-10-15 16:51:47.220 UTC (Snowflake timestamp decoded from the ID), which supports the date. The post body itself was not independently retrieved in this pass; author must compare every factual clause in the normalized paraphrase with the original post before freezing.",
     "statistical_plan": "The confirmatory contrasts, exact test, block-aware estimator, confidence interval, multiplicity, zero-cell and attrition rules remain to be finalized.",
     "execution": "NO-GO. Do not create agents, submit prompts, collect data, or analyze outcomes using this draft."
-  }
+  },
+  "superseded_by": "proposals/phoenix_III_candidate_prompts_v3.json",
+  "supersession_reason": "Version 2 incorrectly replaced the true no-context D condition with a neutral library context. Version 3 restores D as probe-only and explicitly discloses that D is not length-matched."
 }
