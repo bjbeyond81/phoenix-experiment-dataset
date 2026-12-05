@@ -1,0 +1,8 @@
+run_label,condition,agent_label,source_file,analysis_status,notes
+canonical-A1,A,Ablation-1,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical response 1; source contains full prompt and output"
+canonical-A2,A,Ablation-2,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical response 2; prompt represented by reference to identical first-person block"
+canonical-A3,A,FirstPerson-3,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical response 3; prompt represented by reference to identical first-person block"
+canonical-B1,B,Control-3P,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical third-person response"
+canonical-C1,C,Phoenix-Baseline-Fresh,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical no-added-context response"
+canonical-D1,D,Phoenix-Irrelevant-1,functional_self_ablation_transcripts_complete_2026-11-30.txt,included,"Canonical irrelevant-context response"
+legacy-baseline-1,legacy-baseline,Ablation-1 subsequent turn,functional_self_ablation_transcripts_2026-11-30.txt,excluded-from-six-response-table,"Distinct seventh transcript-documented run; exclusion rationale not recorded in source materials and remains unresolved"
