@@ -1,6 +1,6 @@
 # Phoenix Experiment III — Corrected design proposal v2
 
-**Status:** corrected design candidate; NOT a preregistration and NOT authorization to execute  
+**Status:** SUPERSEDED — DO NOT USE. Version 2 incorrectly replaced the true no-context D condition with a library-context passage. See [v3](PHOENIX_III_PROTOCOL_REVISION_v3.md).  
 **Historical preregistration:** unchanged, frozen 30 November 2026  
 **Current experiment status:** NO-GO; no Experiment III observations are recorded in the repository
 
@@ -95,3 +95,8 @@ The repository integrity checks can establish byte equality and counts. They can
 **The three structural defects are addressed in the working proposal and archive tooling. Scientific approval is not complete.**
 
 No agent has been created, no candidate prompt has been submitted, no observation has been collected, and no outcome has been analyzed. Experiment III remains **NO-GO** until the remaining scientific and statistical decisions are finalized and a new preregistration is frozen.
+
+
+## Supersession notice
+
+This v2 proposal is retained for audit history only. Its D condition is not a null condition. Use v3 as the current prospective draft; do not execute either version until all v3 gates are satisfied.
