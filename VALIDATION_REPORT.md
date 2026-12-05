@@ -245,3 +245,28 @@ The v3 regression suite checks:
 These are structural string/count checks only. They do not establish that the event paraphrase is faithful to the source post, that the weather control is semantically neutral, or that whitespace counts equal model-token counts.
 
 The v3 protocol proposal specifies A/B as the primary framing estimand, A/C as secondary, and D contrasts as exploratory. Its block-aware randomization analysis, confidence-interval method, secondary multiplicity, and coder reliability details remain subject to independent statistical review. No experiment was run.
+
+
+## 16. Candidate v3 and current main verification — 5 December 2026
+
+**Current candidate:** `proposals/phoenix_III_candidate_prompts_v3.json`  
+**Protocol draft:** `proposals/PHOENIX_III_PROTOCOL_REVISION_v3.md`  
+**Superseded:** v2 prompt set and v2 protocol draft; do not use.
+
+Candidate v3 regression checks establish:
+- A/B share identical event text and identical probe bytes.
+- A/B framing wrappers are each 27 whitespace-delimited words.
+- A/B complete context blocks and C are each 120 words.
+- A/B/C full prompts are each 214 words.
+- D is exactly the 94-word probe, with no added context.
+- D's shorter length and context-presence confound are explicitly disclosed; D comparisons are exploratory.
+- Candidate remains draft/not frozen/not authorized for execution.
+
+**GitHub Actions run:** [Phoenix remediation validation #47566016445](https://github.com/bjbeyond81/phoenix-experiment-dataset/actions/runs/47566016445)  
+**Validated commit:** `90fb2d882a9b7803c7fe66ce8a134bd4aa617083`  
+**Runner:** Ubuntu hosted runner; CPython 3.12.16.  
+**Result:** SUCCESS — 13 unit tests passed; repository validator passed 16 checks, 0 failures, exit code 0.
+
+The passing checks validate string equality, declared whitespace counts, historical freeze integrity and repository structure. They do not verify the source post body, model-token counts, control semantic neutrality, statistical validity, or platform execution capability.
+
+**Current scientific status remains NO-GO.** The event text is a normalized paraphrase from the historical prompt, not a verified transcript of the X post. The proposed block-aware analysis requires independent statistical approval. The environment record says fresh-agent creation, prompt submission and retrieval are unavailable. No agents were created, no v3 prompts submitted, and no new observations collected.
