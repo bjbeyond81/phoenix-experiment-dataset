@@ -226,3 +226,22 @@ An intermediate run failed because the freeze README had been edited without upd
 - The candidate prompts are not frozen and have not been submitted to agents.
 
 **Status:** the three identified structural/documentation defects are repaired in the working proposal and archive validator. The historical preregistration remains immutable. Experiment III remains **NO-GO**; no observations were collected or analyzed.
+
+
+## 15. Phoenix III candidate v3 regression validation scope
+
+Candidate v3 is the current design draft. Candidate v2 is explicitly superseded and must not be used.
+
+The v3 regression suite checks:
+- A and B contain the exact same event text;
+- A and B framing wrappers have equal 27-word whitespace counts;
+- A/B event context blocks and C context are each 120 whitespace-delimited words;
+- the probe is byte-identical and present in all four full prompts;
+- D is exactly the probe, with no added context;
+- full prompt counts are A=214, B=214, C=214, D=94;
+- the candidate remains not frozen and not authorized for execution;
+- the A/D length/context-presence limitation is explicitly disclosed.
+
+These are structural string/count checks only. They do not establish that the event paraphrase is faithful to the source post, that the weather control is semantically neutral, or that whitespace counts equal model-token counts.
+
+The v3 protocol proposal specifies A/B as the primary framing estimand, A/C as secondary, and D contrasts as exploratory. Its block-aware randomization analysis, confidence-interval method, secondary multiplicity, and coder reliability details remain subject to independent statistical review. No experiment was run.
