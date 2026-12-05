@@ -195,3 +195,34 @@ This re-verification does not resolve the scientific design blockers. The Experi
 The Experiment III freeze manifest still lists seven files but omits the authoritative preregistered protocol. This is an open archive-integrity issue. The successful validator checks only the seven listed files and must not be interpreted as verifying the omitted protocol's inclusion in the freeze bundle.
 
 **Decision:** non-destructive documentation and repository-integrity tooling approved; Experiment III execution remains NO-GO pending a finalized and separately frozen protocol and analysis plan.
+
+
+## 14. Corrected Phoenix III proposal and freeze-manifest repair — 5 December 2026
+
+### Changes made
+
+1. **A/B actor/source confounding:** added `proposals/phoenix_III_candidate_prompts_v2.json`. A and B now contain the same event-body string, same named actor (BJ Beyond), same date, same X URL, and same facts. Only the framing wrapper differs. The construct is described as contextual framing, not grammatical person alone.
+2. **D length mismatch:** the candidate design replaces the old empty D condition with a neutral public-library context. Candidate A/B/C/D each have a 38-word wrapper, 78-word context body, 94-word identical probe and 210 whitespace-delimited words overall. The count method is explicit and is not represented as a model-token count.
+3. **Protocol missing from freeze manifest:** copied the historical preregistered protocol byte-for-byte to `experiment_III/preregistered_protocol_frozen_2026-11-30.md`; added its existing authoritative SHA-256 to `experiment_III/SHA256SUMS.txt`; added a validator check against `environment.json`; retained the root source unchanged.
+4. Added six synthetic candidate-prompt tests covering identical A/B event bodies, identical probe, equal wrapper/body/full-prompt word counts, and draft/no-run status.
+
+### Main-branch CI re-verification
+
+**Run:** [Phoenix remediation validation #47564487437](https://github.com/bjbeyond81/phoenix-experiment-dataset/actions/runs/47564487437)  
+**Commit:** `6b7f5fa046bb861a96cd5fb0a6dcbe83035540ef`  
+**Result:** SUCCESS — 10 Python unit tests passed; repository validator passed 16 checks, 0 failures, exit code 0.
+
+The validator now confirms the protocol snapshot is present in the freeze manifest and its SHA-256 matches the authoritative hash recorded in the environment metadata.
+
+### Failed intermediate validation retained
+
+An intermediate run failed because the freeze README had been edited without updating its frozen checksum. The README was restored byte-for-byte to its original content; the protocol snapshot is documented in the separate v2 proposal and the manifest/validator. The subsequent run above passed. The failed run remains visible in Actions history and is not concealed.
+
+### Remaining scientific limitations
+
+- The normalized event text in the candidate prompt is a paraphrase and has **not** been verified against the original X post; the URL was not accessible to the web reader during this pass. Author confirmation is required.
+- Whitespace word-count equality does not establish model-token equality or semantic equivalence of controls.
+- The confirmatory estimand/contrasts, block-aware analysis, confidence interval, multiplicity, zero-cell, retry/attrition, exclusion/replacement, and coder/blinding rules are not all finalized in a new protocol.
+- The candidate prompts are not frozen and have not been submitted to agents.
+
+**Status:** the three identified structural/documentation defects are repaired in the working proposal and archive validator. The historical preregistration remains immutable. Experiment III remains **NO-GO**; no observations were collected or analyzed.
