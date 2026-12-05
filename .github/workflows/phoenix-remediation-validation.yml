@@ -3,6 +3,7 @@ name: Phoenix remediation validation
 on:
   push:
     branches:
+      - main
       - audit-remediation/**
   pull_request:
     branches:
