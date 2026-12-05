@@ -37,3 +37,18 @@ The next sentence is partially obscured by interface elements and is not transcr
 - Historical protocol, stimuli, records and rc1 remain untouched. No observations or runs added.
 
 The author-supplied excerpt is now sufficient to ground this *attributed vignette*; independent authentication of the full post, exact URL linkage and any hidden text remain unverified. No new preregistration or execution approval is implied.
+
+
+## Supplement — second overlapping screenshot, 5 December 2026
+
+A second author-supplied screenshot shows the overlapping middle paragraphs and the previously obscured ending. PNG dimensions: 1179 × 2556. SHA-256, computed from the supplied file bytes: `825a2b0cab414c9e3164b2d80a59846e8442765ec016e16e79ffecb2cd768d08`. The first screenshot's recorded SHA-256 was also recomputed and matches. Both originals should be retained privately by the author; neither screenshot is uploaded publicly.
+
+Append the following two paragraphs to the visible transcription above:
+
+> AI should assist human judgment, not quietly override it.
+>
+> That’s the real Human Edge.
+
+The overlapping text agrees between the two captures. This supplements and supersedes the earlier limitation concerning the obscured ending and the explicit mention of Human Edge. The complete visible post body is now reconstructable from the two screenshots. The historical attribution to the specific status URL remains unverified independently because the status ID is not visible, and the screenshots do not independently establish the reported ChatGPT behavior.
+
+**Stimulus decision:** keep the already tested rc2 prompts byte-for-byte unchanged. Their paraphrase of the visible account is supported by the screenshots; adding the newly visible Human Edge phrase would change the stimulus and is not necessary for the specified framing contrast. This is a provenance update only, not a new experimental observation, protocol activation, preregistration, or change to the December 10–15 phase. The independent scientific review and other execution gates remain open.
