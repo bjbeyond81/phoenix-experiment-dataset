@@ -128,3 +128,34 @@ The validator checks repository integrity and reproducibility of selected derive
 - replace human blinded coding;
 - establish that no Experiment III execution occurred outside this repository;
 - repair any original experimental file or published archive.
+
+
+## 10. Corrected CI result — 5 December 2026
+
+**GitHub Actions run:** [Phoenix remediation validation #6](https://github.com/bjbeyond81/phoenix-experiment-dataset/actions/runs/47562360052)  
+**Validated commit:** `f70c081ffd428463e84f87ddf2ffb21211557478`  
+**Runner:** Ubuntu 26.04.1 LTS; CPython 3.12.16; Git 2.56.1  
+**Result:** SUCCESS — 15 repository checks passed, 0 failed, exit code 0.
+
+Completed steps:
+- checkout: success;
+- setup Python 3.12: success;
+- `python -m unittest discover -s tests -v`: success;
+- `python scripts/validate_phoenix.py --repo-root .`: success.
+
+The validator's passing checks include:
+- 25 CSV columns and 56 rows;
+- 54 in-window and 2 pre-window rows;
+- 52 in-window Grok replies and 2 self-declared in-window rows;
+- unique non-empty post IDs;
+- populated latency values recomputed from timestamps;
+- all CSV filename/hash pairs agree with the 58-entry checksum manifest;
+- all files named in the Experiment III freeze manifest match their SHA-256 values;
+- 80 unique allocation IDs;
+- each of 20 blocks contains A, B, C and D once;
+- allocation exactly regenerated from the recorded seed;
+- environment metadata records zero agents and no collected data.
+
+**Important limits:** the 58 media files named in the root checksum manifest are absent from the checkout, so their bytes could not be verified. One additional CSV image filename has no hash, as already documented. The Experiment III manifest still omits the authoritative protocol file. The successful run validates repository arithmetic/structure and the frozen allocation only; it does not validate scientific claims, prompt construct validity, source relevance, coder agreement, or an Experiment III outcome.
+
+Earlier failed CI runs remain visible in Actions history. They exposed and led to correction of the test import path and the dataset's descriptive pre-window label. The corrected run above is the first passing end-to-end CI result.
