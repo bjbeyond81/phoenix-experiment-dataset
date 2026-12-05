@@ -1,6 +1,6 @@
 # Validation Report — Phoenix Remediation
 
-**Status:** initial baseline report; remediation scripts and protocol tests have not yet been implemented or run  
+**Status:** updated baseline and CI validation report; read-only integrity validator and synthetic unit tests are implemented on this branch  
 **Audit source:** `PHOENIX_REPOSITORY_AUDIT.md`  
 **Audited revision:** `409b4557fc13bfc108ac196d5ca6f4622945effa`  
 **Working branch:** `audit-remediation/proposal-2026-12-05`
@@ -115,7 +115,7 @@ The first CI attempts exposed two implementation defects in the new harness, not
 1. The test module initially looked for the validator inside `tests/`; corrected to load it from `scripts/`.
 2. The dataset's pre-window flag is stored as descriptive text (`no (pre-August)`), not the literal `no`; corrected to recognize values beginning with `no`.
 
-The failed initial run is retained in the Actions history and must not be represented as a passing validation. A new run on the corrected commit is required to establish the final result.
+The failed initial runs are retained in Actions history. The corrected run and final branch-head run are recorded in sections 10 and 11.
 
 The validator also checks the Experiment III freeze manifest, 80-row allocation, unique participant IDs, one occurrence of A/B/C/D per block, exact seed reproduction, and the recorded NO-GO/no-observation fields. It reports absent Experiment I media files as unavailable for byte-level checking rather than checksum failures.
 
