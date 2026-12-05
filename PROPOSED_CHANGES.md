@@ -219,3 +219,23 @@
 | PC-P3-01 to PC-P3-04 | Proposed | Editorial alignment and validation usability |
 
 No source repository file, published record, observation or preregistration has been altered by these proposals.
+
+
+## Supporting P1 proposal artifacts added
+
+The following branch-only proposal artifacts now contain more operational detail:
+
+- `proposals/PHOENIX_III_PROTOCOL_REVISION_PROPOSAL.md` — recommended construct definition and revised condition framing; explicit NO-GO boundary.
+- `proposals/FUNCTIONAL_SELF_EVIDENCE_NOTICE.md` — exact unsupported claims and proposed evidence-status notice for the functional-self pilot.
+- `proposals/experiment_II_run_inventory.csv` — six canonical response runs plus the separately documented legacy baseline; its exclusion reason remains unresolved.
+- `proposals/experiment_III_coding_schema_proposal.csv` — proposed long-format per-citation coding fields.
+- `proposals/experiment_III_execution_log_schema.csv` — proposed attempt/retry/exclusion/replacement audit fields.
+- `proposals/README.md` — preservation and proposal-only status.
+
+## Validation tooling added
+
+- `scripts/validate_phoenix.py`
+- `tests/test_validate_phoenix.py`
+- `.github/workflows/phoenix-remediation-validation.yml`
+
+GitHub Actions run #6 passed the implemented read-only checks: 15 passed, 0 failed. This validates data structure and frozen allocation integrity, not scientific interpretation or behavioral outcomes. See `VALIDATION_REPORT.md`.
