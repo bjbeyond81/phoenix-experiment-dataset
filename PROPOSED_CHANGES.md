@@ -239,3 +239,31 @@ The following branch-only proposal artifacts now contain more operational detail
 - `.github/workflows/phoenix-remediation-validation.yml`
 
 GitHub Actions run #6 passed the implemented read-only checks: 15 passed, 0 failed. This validates data structure and frozen allocation integrity, not scientific interpretation or behavioral outcomes. See `VALIDATION_REPORT.md`.
+
+
+## Addendum — Phoenix III structural correction v2 (5 December 2026)
+
+### PC-P1-01 — A/B actor/source confounding
+
+- **Original:** A says “I posted”; B says “an agent posted”, so actor identity changes with grammatical person.
+- **Proposed correction:** use one byte-identical event body in A and B. Both name BJ Beyond as the actor and share the same date, URL, factual statements and conclusion. Change only the framing wrapper: autobiographical context available for the task versus third-person information about BJ Beyond.
+- **Construct label:** contextual framing, not grammatical person alone and not evidence of actual agent experience.
+- **Artifact:** `proposals/phoenix_III_candidate_prompts_v2.json`.
+- **Validation:** synthetic tests assert exact A/B body equality and identical probe bytes.
+
+### PC-P1-02 — D prompt-length mismatch
+
+- **Original:** D is the probe alone (94 whitespace-delimited words shorter than A/B/C).
+- **Proposed correction:** replace D in the candidate design with a neutral public-library context. A/B/C/D each have 38 wrapper words, 78 context-body words and the same 94-word probe; each full prompt is 210 whitespace-delimited words.
+- **Counting rule:** whitespace-delimited words, not model tokens. Tokenizer and semantic-equivalence checks remain required before preregistration.
+- **Artifact:** `proposals/phoenix_III_candidate_prompts_v2.json`.
+- **Validation:** six synthetic tests cover equal counts, identical A/B event body, identical probe and draft/no-run status.
+
+### PC-P2-07 — Historical protocol omitted from Experiment III freeze manifest
+
+- **Original:** manifest covered seven files but did not include the authoritative preregistered protocol.
+- **Correction:** added an exact snapshot at `experiment_III/preregistered_protocol_frozen_2026-11-30.md`, included the recorded SHA-256 in the manifest, and added a validator check against `environment.json`.
+- **Preservation:** root-level historical preregistration remains unchanged; the old prompt JSON, randomization seed and allocation remain historical.
+- **Validation:** CI reports the protocol snapshot check PASS.
+
+**Boundary:** These are corrected working artifacts and archive checks. They do not amend the historical preregistration or authorize Experiment III execution.
