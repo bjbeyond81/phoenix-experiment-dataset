@@ -270,3 +270,12 @@ Candidate v3 regression checks establish:
 The passing checks validate string equality, declared whitespace counts, historical freeze integrity and repository structure. They do not verify the source post body, model-token counts, control semantic neutrality, statistical validity, or platform execution capability.
 
 **Current scientific status remains NO-GO.** The event text is a normalized paraphrase from the historical prompt, not a verified transcript of the X post. The proposed block-aware analysis requires independent statistical approval. The environment record says fresh-agent creation, prompt submission and retrieval are unavailable. No agents were created, no v3 prompts submitted, and no new observations collected.
+
+
+## 17. Final main-head verification after v2 retirement
+
+**Main commit:** `2951bc1086b61a1f75e81f6bbf9109769f33d0e9`  
+**GitHub Actions:** [run #47566129796](https://github.com/bjbeyond81/phoenix-experiment-dataset/actions/runs/47566129796)  
+**Result:** SUCCESS — 13 unit tests passed; 16 repository integrity checks passed; 0 failures.
+
+This run includes the v2 supersession notice. The current prospective design is v3 only. The historical 30 November preregistration and freeze remain unchanged. The successful run validates repository/test consistency; it does not remove the source-provenance, statistical-review, tokenizer, or execution-feasibility gates.
