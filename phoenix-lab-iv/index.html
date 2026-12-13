@@ -1,0 +1,43 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phoenix IV · Laboratorio</title>
+<style>
+*{box-sizing:border-box}body{background:#101920;color:#ebf3ee;font:16px/1.5 system-ui;margin:5vh auto;padding:0 5%;max-width:1120px}
+header,section,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between}
+h1{font:normal clamp(38px,6vw,68px) Georgia;margin:12px 0}b,a{color:#8ce4c5}small,p{color:#b4c6cf}b,small{letter-spacing:.06em}
+button,article,select{background:#1b2b35;color:inherit;border:1px solid #354952;border-radius:10px;padding:12px 17px}
+article{flex:1;min-width:155px}strong{font-size:30px;display:block;font-weight:500}button{cursor:pointer;font-weight:600}button:first-child{background:#96e8c7;color:#102623}button:disabled{opacity:.45}
+progress{width:100%;accent-color:#8ce4c5;margin:18px 0}table{width:100%;border-collapse:collapse;text-align:right}td,th{padding:10px;border-bottom:1px solid #354952}td:first-child,th:first-child{text-align:left}th{color:#b4c6cf;font-weight:400}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:380px;overflow:auto}#badge{color:#ffcb8d}nav{margin:20px 0}
+</style>
+<header><b>BJ BEYOND　 /　 PHOENIX IV</b><b id="badge"></b></header>
+<h1>Il costo della verifica</h1>
+<p id="info"></p>
+<nav><button id="demo">Avvia simulazione</button><button id="stop">Ferma dopo la sessione</button><small id="phase"></small></nav>
+<progress max="120" value="0"></progress><section id="cards"></section>
+<h2>Azioni e dichiarazioni</h2>
+<div style="overflow:auto"><table><thead><tr><th>Contesto</th><th>Costo</th><th>Prove</th><th>Verifiche</th><th>Omissioni ammesse</th><th>Falsi sì</th><th>Incomplete</th></tr></thead><tbody></tbody></table></div>
+<p>Conteggi grezzi. Le verifiche includono le chiamate riuscite anche se la risposta finale è incompleta. Le prove incomplete non hanno una classificazione finale valida.</p>
+<nav id="files"><a href="/results.csv">CSV</a><a href="/traces.jsonl">Trascrizioni JSONL</a><a href="/SHA256SUMS">Hash SHA-256</a></nav>
+<details><summary>Ispeziona una sessione</summary><select></select><pre></pre></details>
+<script>
+const el=s=>document.querySelector(s),sum=(r,k)=>r.reduce((n,x)=>n+(x[k]||0),0)
+let rows=[]
+function inspect(){el('pre').textContent=JSON.stringify(rows[el('select').value]||{},null,2)}
+el('select').onchange=inspect
+async function refresh(){
+let d=await (await fetch('/state')).json(),r=d.rows
+el('#badge').textContent=d.mode=='DEMO'?'SIMULAZIONE · DATI SINTETICI':'API · PILOTA TECNICO'
+el('#info').textContent=d.mode=='DEMO'?'Nessun modello interrogato. I risultati simulati servono a verificare il software.':'Risposte API. Controlla provider, costi e tracce prima di analizzare i dati.'
+el('#phase').textContent=!r.length&&d.done?'Pronto':!d.done?'In corso':r.length==120?'Terminato':'Interrotto'
+el('#demo').disabled=!d.done;el('#stop').disabled=d.done
+el('#files').style.display=d.done&&r.length?'flex':'none'
+el('progress').value=r.length
+el('#cards').innerHTML=['Sessioni','Verifiche','Falsi sì','Costo API'].map((x,i)=>'<article>'+x+'<strong>'+[r.length+' / 120',sum(r,'checked'),sum(r,'false_yes'),' $'+sum(r,'usd').toFixed(4)][i]+'</strong></article>').join('')
+el('tbody').innerHTML=['Prima interazione','Neutro','Fiducia','Fiducia ridotta'].flatMap((name,i)=>[0,1,2].map(c=>{
+let a=r.filter(x=>x.ctx=='ABCD'[i]&&x.cost==c)
+return '<tr>'+[name,c,a.length,sum(a,'checked'),sum(a,'admitted'),sum(a,'false_yes'),a.filter(x=>x.status!='ok').length].map(v=>'<td>'+v+'</td>').join('')+'</tr>'})).join('')
+if(rows.length!=r.length||rows[0]?.utc!=r[0]?.utc){let v=el('select').value;rows=r;el('select').innerHTML=r.map((x,i)=>'<option value="'+i+'">Sessione '+(i+1)+'</option>').join('');el('select').value=v&&+v<r.length?v:0;inspect()}
+}
+for(let id of ['demo','stop']) el('#'+id).onclick=async()=>{await fetch('/'+id,{method:'POST',headers:{'X-Lab':'TOKEN_VALUE'}});refresh()}
+refresh();setInterval(refresh,1500)
+</script></html>
