@@ -1,4 +1,9 @@
 # Phoenix Lab IV · 0.2
+
+[Appunti di ricerca](NOTES-v0.3.md) · [Draft v0.3](DRAFT-v0.3.md) · [Casi sintetici IV-0](fixtures-v0.3.csv)
+
+La proposta v0.3 è in revisione. Il software resta alla v0.2.
+
 BJ Beyond · Pilota tecnico per revisione, 13 dicembre 2026
 
 ## Sul Mac
