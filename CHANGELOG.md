@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.3 — 18 Dec 2026
+
+- Privacy redaction only. The author line and the citation line of the Experiment III pre-registration (both copies) now read "BJ Beyond". In `functional_self_ablation_transcripts_complete_2026-11-30.txt` a personal handle is replaced with "[redacted]". Protocol text, hypotheses, analysis plan and data are unchanged. None of these files is in the root `SHA256SUMS.txt`, which is unchanged.
+- The Experiment III freeze manifest now covers the privacy-redacted copy and a separate `privacy_redaction.json` provenance record. The original protocol commit and SHA-256 remain unchanged in the historical metadata; the redacted copies have a distinct SHA-256. The integrity validator checks both digests against their corresponding records and verifies both current copies.
+
 ## v1.1.2 — 24 Nov 2026
 
 - Added the public post identifiers and x.com URLs for the 14 Nov 2026 bare-mention row: user post 2121566020196278434, Grok reply 2121566349344354311. The image media identifier is HXFRWi4XgAAszLH. The image is still not redistributed and is still not in SHA256SUMS. Row counts are unchanged (56 rows, 54 in-window).

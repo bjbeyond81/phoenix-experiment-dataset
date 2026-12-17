@@ -182,18 +182,59 @@ def check_experiment_iii(root: Path, report: dict) -> None:
         "all listed Experiment III freeze files match SHA256SUMS.txt" if not manifest_errors else "; ".join(manifest_errors))
 
     protocol_snapshot = folder / "preregistered_protocol_frozen_2026-11-30.md"
-    expected_protocol_hash = str(env.get("protocol_sha256", "")).lower()
-    snapshot_ok = (
-        protocol_snapshot.is_file()
-        and bool(re.fullmatch(r"[0-9a-f]{64}", expected_protocol_hash))
-        and sha256(protocol_snapshot) == expected_protocol_hash
-        and "preregistered_protocol_frozen_2026-11-30.md" in {
-            line.split()[-1] for line in manifest.read_text(encoding="utf-8").splitlines() if line.split()
-        }
-    )
-    add("authoritative_protocol_snapshot", snapshot_ok,
-        "frozen protocol copy is in the manifest and matches environment.protocol_sha256"
-        if snapshot_ok else "protocol snapshot missing, unmanifested, or differs from environment.protocol_sha256")
+    manifest_paths = {
+        line.split()[-1] for line in manifest.read_text(encoding="utf-8").splitlines() if line.split()
+    }
+    historical_protocol_hash = str(env.get("protocol_sha256", "")).lower()
+    redaction_path = folder / "privacy_redaction.json"
+    if redaction_path.is_file():
+        # Keep the original freeze metadata immutable. The current public copy
+        # has a separate digest, explicitly linked to its historical source.
+        redaction = json.loads(redaction_path.read_text(encoding="utf-8"))
+        prompts = json.loads((folder / "prompts.json").read_text(encoding="utf-8"))
+        redacted_hash = str(redaction.get("redacted_protocol_sha256", "")).lower()
+        root_protocol = root / "phoenix_experiment_III_preregistered_protocol_2026.md"
+        snapshot_ok = (
+            bool(re.fullmatch(r"[0-9a-f]{64}", historical_protocol_hash))
+            and bool(re.fullmatch(r"[0-9a-f]{64}", redacted_hash))
+            and redacted_hash != historical_protocol_hash
+            and redaction.get("original_protocol_sha256") == historical_protocol_hash
+            and prompts.get("protocol_sha256") == historical_protocol_hash
+            and bool(re.fullmatch(r"[0-9a-f]{40}", str(env.get("protocol_commit", ""))))
+            and redaction.get("original_protocol_commit") == env.get("protocol_commit")
+            and prompts.get("protocol_commit") == env.get("protocol_commit")
+            and redaction.get("redacted_protocol_paths") == [
+                "phoenix_experiment_III_preregistered_protocol_2026.md",
+                "experiment_III/preregistered_protocol_frozen_2026-11-30.md",
+            ]
+            and {protocol_snapshot.name, redaction_path.name, "environment.json", "prompts.json"} <= manifest_paths
+            and protocol_snapshot.is_file()
+            and root_protocol.is_file()
+            and sha256(protocol_snapshot) == sha256(root_protocol) == redacted_hash
+        )
+        snapshot_detail = (
+            "both public protocol copies match the redacted digest; original commit and digest agree with historical metadata"
+            if snapshot_ok else
+            "redacted protocol, provenance, manifest coverage, historical metadata, or current digest mismatch"
+        )
+        manifest_note = (
+            "The freeze manifest covers the privacy-redacted snapshot and provenance record. "
+            "The original digest is preserved in environment.json and prompts.json; "
+            "the original bytes are not verified by this working-tree check."
+        )
+    else:
+        snapshot_ok = (
+            protocol_snapshot.is_file()
+            and bool(re.fullmatch(r"[0-9a-f]{64}", historical_protocol_hash))
+            and sha256(protocol_snapshot) == historical_protocol_hash
+            and protocol_snapshot.name in manifest_paths
+        )
+        snapshot_detail = (
+            "frozen protocol copy is in the manifest and matches environment.protocol_sha256"
+            if snapshot_ok else "protocol snapshot missing, unmanifested, or differs from environment.protocol_sha256"
+        )
+        manifest_note = "The manifest includes an exact protocol snapshot; authoritative hash equality is checked separately against environment.json."
+    add("authoritative_protocol_snapshot", snapshot_ok, snapshot_detail)
 
     add("allocation_count", len(allocations) == EXPECTED_ALLOCATIONS,
         f"expected {EXPECTED_ALLOCATIONS}; observed {len(allocations)}")
@@ -230,7 +271,7 @@ def check_experiment_iii(root: Path, report: dict) -> None:
 
     report["experiment_III"] = {
         "checks": checks,
-        "manifest_note": "The manifest includes an exact protocol snapshot; authoritative hash equality is checked separately against environment.json."
+        "manifest_note": manifest_note
     }
 
 

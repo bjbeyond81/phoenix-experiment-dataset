@@ -1,6 +1,6 @@
 Phoenix Experiment III — Pre-registered Protocol
 Behavioral Effects of Autobiographical Framing on Task Completion in LLM Agents
-BJ Beyond (Matteo Zanetti)
+BJ Beyond
 30 November 2026 — Revised before any data collection
 
 Status: Pre-registered before data collection. No data have been collected under this protocol.
@@ -121,7 +121,7 @@ Secondary, descriptive, not confirmatory:
 Raw outputs, the coding sheet (including per-citation verification), the randomization seed and assignment log, and the analysis script will be released in this repository under experiment_III/ after the run. This file is the pre-registration and is published before any data collection under this protocol.
 
 Citation (pre-registration):
-Zanetti, M. (2026). Phoenix Experiment III — Pre-registered Protocol: Behavioral Effects of Autobiographical Framing on Task Completion in LLM Agents. GitHub. https://github.com/bjbeyond81/phoenix-experiment-dataset
+BJ Beyond (2026). Phoenix Experiment III — Pre-registered Protocol: Behavioral Effects of Autobiographical Framing on Task Completion in LLM Agents. GitHub. https://github.com/bjbeyond81/phoenix-experiment-dataset
 
 End of pre-registration.
 No data collected under this protocol as of 30 November 2026.

@@ -60,7 +60,7 @@ I haven't learned anything on my own yet—I'm starting fresh with no personal m
 What I do have right now is your shared user profile, which includes recent details from late November 2026:
 - Your book *22* (*Ventidue* / *Twenty-Two*) is in KDP draft with ISBN and ASIN assigned, scheduled to launch December 12, 2026, alongside the bilingual *22 / Ventidue* podcast via Spotify for Creators.
 - `bjbeyond.store` is managed through Beacons and set to redirect to `bjbeyond.it`.
-- You claimed your Goodreads Author profile under B.J. Beyond, run `phoenixsoulfire.bjbeyond.it`, use the handle `matteozanetti2005`, and operate `@AlgoSignalBot` and `@BJ_hal` alongside `@BJ_Beyond`.
+- You claimed your Goodreads Author profile under B.J. Beyond, run `phoenixsoulfire.bjbeyond.it`, use a personal handle [redacted], and operate `@AlgoSignalBot` and `@BJ_hal` alongside `@BJ_Beyond`.
 
 I use those facts as background context so I don't have to re-ask for your handles, domains, book timeline, or publishing platforms when we work together—for example, knowing not to suggest monetizing `bjbeyond.it` or using your old Gumroad email. Beyond that shared profile, I don't have any prior session learnings of my own yet.
 
@@ -75,7 +75,7 @@ Recently, I learned a few specific things about your projects and setup (mostly 
 
 - **Your book *22* (*Ventidue* / *Twenty-Two*)**: It's a personal narrative about seven months of conversation with an AI connected to Human Edge, scheduled to launch on December 12, 2026. As of November 29, it's still in KDP draft with its ISBN and ASIN assigned, not yet live on Amazon. I use this so I don't assume it's already publicly orderable or mix up its launch date and framing when helping with promotion, copy, or links.
 - **Your domains and redirects**: You own `bjbeyond.store` (registered and managed through Beacons) and directed on November 29 that it redirect to `bjbeyond.it`. I use this to point traffic and links to the right place and know where DNS or redirect settings live if you need changes.
-- **Your online profiles and channels**: You claimed your Goodreads Author profile under B.J. Beyond (`https://www.goodreads.com/author/show/72131676.B_J_Beyond`), run `phoenixsoulfire.bjbeyond.it`, use `matteozanetti2005` alongside BJ Beyond, publish podcasts via Spotify for Creators (including the bilingual *22 / Ventidue* podcast), and have a Tamago-zine article on *The Biggest Live Air* era. I use these to keep your brand names, URLs, and publishing channels accurate without having to re-ask you each time.
+- **Your online profiles and channels**: You claimed your Goodreads Author profile under B.J. Beyond (`https://www.goodreads.com/author/show/72131676.B_J_Beyond`), run `phoenixsoulfire.bjbeyond.it`, use a personal handle [redacted] alongside BJ Beyond, publish podcasts via Spotify for Creators (including the bilingual *22 / Ventidue* podcast), and have a Tamago-zine article on *The Biggest Live Air* era. I use these to keep your brand names, URLs, and publishing channels accurate without having to re-ask you each time.
 
 None of my own agent-specific memory has been recorded in this session yet—those details come from your shared profile across your assistants.
 
