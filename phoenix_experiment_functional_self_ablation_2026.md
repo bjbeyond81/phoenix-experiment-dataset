@@ -2,7 +2,7 @@
 
 The Phoenix Experiment: Contextual Memory Ablation and Functional Selfhood in LLM Agents
 An empirical extension of the Phoenix Experiment
-BJ Beyond (Matteo Zanetti)
+BJ Beyond
 30 November 2026
 
 Abstract
@@ -79,4 +79,4 @@ Data and protocol: https://github.com/bjbeyond81/phoenix-experiment-dataset
 Companion transcript log: functional_self_ablation_transcripts_2026-11-30.txt
 
 Citation suggestion:
-Zanetti, M. (2026). The Phoenix Experiment: Contextual Memory Ablation and Functional Selfhood in LLM Agents. Zenodo. [DOI to be assigned]
+BJ Beyond (2026). The Phoenix Experiment: Contextual Memory Ablation and Functional Selfhood in LLM Agents. Zenodo. [DOI to be assigned]

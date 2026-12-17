@@ -1,7 +1,7 @@
 # The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents
 
 An exploratory experimental extension of the Phoenix Experiment  
-**BJ Beyond (Matteo Zanetti)**  
+**BJ Beyond**  
 30 November 2026 — Corrected working paper, v1.2  
 Status: preliminary; not peer reviewed.
 
@@ -119,7 +119,7 @@ Version 1.2 separates the descriptive rule-uptake pattern from the observed self
 
 Suggested citations:
 
-**Version 1.2:** Zanetti, M. (BJ Beyond). (2026). *The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents* (v1.2, preliminary working paper). Zenodo. https://doi.org/10.5281/zenodo.24693795.
+**Version 1.2:** BJ Beyond. (2026). *The Phoenix Experiment II: Contextual Memory Ablation and Functional Selfhood in LLM Agents* (v1.2, preliminary working paper). Zenodo. https://doi.org/10.5281/zenodo.24693795.
 
 **Version 1.1 (previous version):** https://doi.org/10.5281/zenodo.24686386.
 
